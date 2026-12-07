@@ -3,20 +3,20 @@ window.SUNNY_CONTENT = {
   "profile": {
     "name": "Sunny Ryu",
     "focus": {
-      "en": "GLOBAL BRAND MARKETING EXPERT\nCULTURE, COMMUNICATIONS & GROWTH",
-      "ko": "GLOBAL BRAND MARKETING EXPERT\nCULTURE, COMMUNICATIONS & GROWTH"
+      "en": "GLOBAL-TO-LOCAL GTM & BUSINESS INTEGRATION LEADER\nSTRATEGY, PEOPLE & GROWTH",
+      "ko": "GLOBAL-TO-LOCAL GTM & BUSINESS INTEGRATION LEADER\nSTRATEGY, PEOPLE & GROWTH"
     },
     "location": {
       "en": "Seoul · Korea & Asia",
       "ko": "서울 · 한국과 아시아"
     },
     "statement": {
-      "en": "A career built across global brands, marketing and business. Nine years at EA connecting entertainment, football and culture — turning fan insight into locally relevant experiences, partner ecosystems and business growth across Korea and Asia.",
-      "ko": "글로벌 브랜드와 함께 마케팅과 비즈니스 전반을 경험해 온 커리어. 그중 9년은 EA에서 엔터테인먼트와 축구 문화, 팬 경험을 연결하며 한국과 아시아의 브랜드 경험, 파트너십, 비즈니스 성장을 만들어왔습니다."
+      "en": "Over 20 years across global brands, technology, games and sports, I have translated global strategies into locally relevant opportunities. My strength lies in connecting people, markets and business priorities — creating clarity, building alignment and turning complex strategies into coordinated execution.",
+      "ko": "20년간 글로벌 브랜드, 기술, 게임, 스포츠 산업에서 글로벌 전략을 시장에 맞는 기회로 연결해 왔습니다. 사람과 시장, 사업 우선순위를 연결하고 방향과 역할을 명확히 하여 복잡한 전략을 공동의 실행으로 전환하는 것이 저의 강점입니다."
     },
     "mission": {
-      "en": "Turn passion and cultural insight into participation and choice. Extend digital fandom into meaningful brand experiences and business growth. Bring global teams and local partners together to create lasting value.",
-      "ko": "사람들의 열정과 문화적 인사이트를 실제 참여와 선택으로 연결하고 싶습니다. 디지털 팬덤을 의미 있는 브랜드 경험과 비즈니스 성장으로 확장하고, 글로벌 팀과 로컬 파트너가 함께 지속되는 가치를 만들도록 이끌겠습니다."
+      "en": "Build on my global go-to-market experience while broadening my understanding of business beyond marketing. I believe leadership is about enabling collective success, not the size of a team. Stay curious, hands-on and committed to learning.",
+      "ko": "글로벌 GTM 경험을 바탕으로 마케팅을 넘어 사업 전반에 대한 이해를 넓히고 싶습니다. 리더십은 팀의 크기보다 공동의 성공을 이끌어내는 능력이라고 믿습니다. 호기심과 실행력, 배우는 자세를 잃지 않겠습니다."
     },
     "email": "sunny.ryu@hotmail.com",
     "linkedin": "https://www.linkedin.com/in/sunny-ryu-94ba6843",
@@ -244,16 +244,16 @@ window.SUNNY_CONTENT = {
     ],
     "keywords": [
       {
-        "en": "Football Culture",
-        "ko": "축구 문화"
+        "en": "Global-to-Local GTM",
+        "ko": "글로벌·로컬 GTM"
       },
       {
-        "en": "Global & Local",
-        "ko": "글로벌과 로컬"
+        "en": "Business Integration",
+        "ko": "사업 실행 통합"
       },
       {
-        "en": "Partners & Growth",
-        "ko": "파트너와 성장"
+        "en": "Culture & Growth",
+        "ko": "문화와 성장"
       }
     ],
     "brandMessage": "I'M STILL IN PROGRESS."
@@ -271,19 +271,19 @@ window.SUNNY_CONTENT = {
         "ko": "2026 — 현재"
       },
       "headline": {
-        "en": "Use experience to find the next growth opportunity.",
-        "ko": "쌓아온 경험으로 시장의 다음 성장 기회를 찾다"
+        "en": "Turn market insight into growth priorities and GTM readiness.",
+        "ko": "한국 시장 인사이트를 성장 우선순위와 GTM 실행 준비로"
       },
       "keywords": {
         "en": [
-          "Korea Market Strategy",
-          "Consumer Insight",
-          "Integrated Marketing"
+          "Executive Advisory",
+          "Market Growth Strategy",
+          "GTM Readiness"
         ],
         "ko": [
-          "한국 시장 전략",
-          "소비자 인사이트",
-          "통합 마케팅"
+          "경영진 전략 지원",
+          "시장 성장 전략",
+          "GTM 실행 준비"
         ]
       },
       "roles": [
@@ -308,14 +308,14 @@ window.SUNNY_CONTENT = {
           },
           "approach": {
             "en": [
-              "Analyse player behaviour, market signals and category dynamics across flagship mobile puzzle titles.",
-              "Recommend creative, media and partnership priorities.",
-              "Review market fit, execution risks and measurement with global teams and agencies."
+              "Analyse consumer behaviour, competitive market signals and category dynamics across flagship mobile puzzle titles.",
+              "Advise global leadership on Korea growth priorities, integrated brand and acquisition test plans and measurement frameworks.",
+              "Coordinate global teams and local agencies on campaign development, market fit, execution dependencies and readiness."
             ],
             "ko": [
-              "대표 모바일 퍼즐 타이틀의 유저 행동, 시장 신호와 카테고리 동향 분석",
-              "크리에이티브·미디어·파트너십 우선순위 제안",
-              "글로벌 팀·에이전시와 시장 적합성, 실행 리스크, 측정 방향 검토"
+              "대표 모바일 퍼즐 타이틀의 소비자 행동, 경쟁 시장 신호와 카테고리 동향 분석",
+              "글로벌 경영진에 한국 성장 우선순위, 브랜드·UA 테스트 계획 및 측정 프레임워크 제안",
+              "글로벌 팀과 현지 에이전시의 캠페인 개발, 시장 적합성, 실행 준비 및 의존 관계 조율"
             ]
           },
           "insight": {
@@ -324,33 +324,33 @@ window.SUNNY_CONTENT = {
           },
           "impact": {
             "en": [
-              "Support strategic decisions for Korea test GTM.",
-              "Support local campaign development and execution readiness."
+              "Support executive decisions on Korea growth opportunities and test GTM.",
+              "Coordinate local campaign execution readiness and cross-market localization planning."
             ],
             "ko": [
-              "한국 시장 테스트 GTM을 위한 전략적 판단 지원",
-              "현지 캠페인 개발과 실행 준비 지원"
+              "한국 성장 기회 및 테스트 GTM에 대한 경영진 의사결정 지원",
+              "현지 캠페인 실행 준비 및 타 시장 현지화 계획 조율"
             ]
           },
           "id": "dream-games",
           "headline": {
-            "en": "Use experience to find the next growth opportunity.",
-            "ko": "쌓아온 경험으로 시장의 다음 성장 기회를 찾다"
+            "en": "Turn market insight into growth priorities and GTM readiness.",
+            "ko": "한국 시장 인사이트를 성장 우선순위와 GTM 실행 준비로"
           },
           "summary": {
-            "en": "An independent consulting engagement supporting a global mobile game publisher's Korea growth through cultural insight, consumer understanding and integrated marketing strategy.",
-            "ko": "글로벌 모바일 게임 퍼블리셔의 독립 컨설턴트로서 문화·고객·파트너십에 대한 이해를 바탕으로 한국 시장의 성장과 통합 마케팅 전략을 지원하는 현재 진행형의 프로젝트입니다."
+            "en": "Advise global leadership on Korea market growth, translating competitive and consumer insight into business priorities, integrated GTM plans and execution readiness.",
+            "ko": "글로벌 경영진의 한국 시장 성장 전략을 지원하며 경쟁·소비자 인사이트를 사업 우선순위와 통합 GTM 계획, 실행 준비로 연결합니다."
           },
           "keywords": {
             "en": [
-              "Korea Market Strategy",
-              "Consumer Insight",
-              "Integrated Marketing"
+              "Executive Advisory",
+              "Market Growth Strategy",
+              "GTM Readiness"
             ],
             "ko": [
-              "한국 시장 전략",
-              "소비자 인사이트",
-              "통합 마케팅"
+              "경영진 전략 지원",
+              "시장 성장 전략",
+              "GTM 실행 준비"
             ]
           },
           "shortTitle": {
@@ -376,19 +376,19 @@ window.SUNNY_CONTENT = {
         "ko": "2017 — 2026"
       },
       "headline": {
-        "en": "From local insight to global influence.",
-        "ko": "로컬 인사이트가 글로벌 성장의 방향에 영향을 주도록"
+        "en": "Translate global strategy into regional growth.",
+        "ko": "글로벌 전략을 지역 성장으로 연결"
       },
       "keywords": {
         "en": [
-          "Football Licensing & Partnerships",
-          "Capability Building",
-          "Fandom & Delivery Systems"
+          "Franchise GTM",
+          "Business Integration",
+          "Market Growth"
         ],
         "ko": [
-          "축구 라이선스와 파트너십",
-          "조직 구축",
-          "팬덤과 실행 체계"
+          "프랜차이즈 GTM",
+          "사업 통합",
+          "시장 성장"
         ]
       },
       "image": "assets/images/partnerships-main.jpg",
@@ -450,42 +450,56 @@ window.SUNNY_CONTENT = {
           },
           "impact": {
             "en": [
-              "Deliver **70+ football partner activations per year** (K League, Premier League, LALIGA, Bundesliga, Saudi Pro League, Serie A, Ligue 1, Liverpool FC, Manchester City, Paris Saint-Germain, Tottenham Hotspur, Juventus, Borussia Dortmund, Chelsea FC, Real Madrid, and other global and Asian football partners).",
-              "Grow fan engagement **150% year on year**.",
               "Reduce average asset approval time from **13 to 8 days**.",
               "Grow measurable direct revenue contribution **more than 2× YoY in the final year**.",
-              "Establish a dedicated Asia & MENA function and a repeatable partnership delivery model."
+              "Establish a dedicated Asia & MENA function and a repeatable partnership delivery model.",
+              "Deliver **70+ football partner activations per year** (K League, Premier League, LALIGA, Bundesliga, Saudi Pro League, Serie A, Ligue 1, Liverpool FC, Manchester City, Paris Saint-Germain, Tottenham Hotspur, Juventus, Borussia Dortmund, Chelsea FC, Real Madrid, and other global and Asian football partners).",
+              "Grow fan engagement **150% year on year**."
             ],
             "ko": [
-              "**연 70개 이상**의 축구 파트너 액티베이션 실행 (K리그, 프리미어리그, 라리가, 분데스리가, 사우디 프로리그, 세리에 A, 리그앙, 리버풀 FC, 맨체스터 시티, PSG, 토트넘 홋스퍼, 유벤투스, 보루시아 도르트문트, 첼시 FC, 레알 마드리드 등 전 세계 및 아시아 축구 파트너와 협업)",
-              "팬 인게이지먼트 **전년 대비 150% 성장**",
               "평균 어셋 승인 기간 **13일 → 8일**",
               "마지막 연도의 측정 가능한 직접 매출 기여 **전년 대비 2배 이상 성장**",
-              "아시아·MENA 전담 조직과 반복 가능한 파트너십 실행 체계 안착"
+              "아시아·MENA 전담 조직과 반복 가능한 파트너십 실행 체계 안착",
+              "**연 70개 이상**의 축구 파트너 액티베이션 실행 (K리그, 프리미어리그, 라리가, 분데스리가, 사우디 프로리그, 세리에 A, 리그앙, 리버풀 FC, 맨체스터 시티, PSG, 토트넘 홋스퍼, 유벤투스, 보루시아 도르트문트, 첼시 FC, 레알 마드리드 등 전 세계 및 아시아 축구 파트너와 협업)",
+              "팬 인게이지먼트 **전년 대비 150% 성장**"
             ]
           },
           "id": "football",
           "headline": {
-            "en": "Make football partnerships a regional growth capability.",
-            "ko": "축구 파트너십을 지역의 성장 역량으로 만들다"
+            "en": "Build a regional operating model for measurable business growth.",
+            "ko": "측정 가능한 사업 성장을 위한 지역 운영 체계 구축"
           },
           "summary": {
-            "en": "Identified a growth opportunity for FC in Asia and built a dedicated function connecting global football partners with local fandom.",
-            "ko": "FC의 아시아 성장에 필요한 새로운 역량을 찾아, 글로벌 축구 파트너와 지역 팬덤을 연결하는 전담 조직을 구축했습니다."
+            "en": "Built a dedicated Asia & MENA capability aligning global franchise priorities, local market needs, partner commitments and execution processes across a matrix organisation.",
+            "ko": "글로벌 프랜차이즈 우선순위와 로컬 시장 요구, 파트너 목표, 실행 프로세스를 매트릭스 조직에서 통합하는 아시아·MENA 전담 기능을 구축했습니다."
           },
           "keywords": {
             "en": [
-              "Football Licensing & Partnerships",
-              "Capability Building",
-              "Fandom & Delivery Systems"
+              "Regional Business Integration",
+              "Operating Model",
+              "Commercial Outcomes"
             ],
             "ko": [
-              "축구 라이선스와 파트너십",
-              "조직 구축",
-              "팬덤과 실행 체계"
+              "지역 사업 통합",
+              "운영 체계",
+              "사업 성과"
             ]
           },
           "highlights": [
+            {
+              "value": "13 → 8 days",
+              "label": {
+                "en": "Average asset approval time",
+                "ko": "평균 어셋 승인 기간"
+              }
+            },
+            {
+              "value": "2×+",
+              "label": {
+                "en": "Direct revenue contribution / final-year YoY",
+                "ko": "최종 연도 직접 매출 기여 성장"
+              }
+            },
             {
               "value": "70+",
               "label": {
@@ -573,23 +587,23 @@ window.SUNNY_CONTENT = {
           },
           "id": "korea",
           "headline": {
-            "en": "Let Korean cultural insight shape global products.",
-            "ko": "한국의 문화적 인사이트를 글로벌 제품에 반영하다"
+            "en": "Translate global franchise priorities into Korean market growth.",
+            "ko": "글로벌 프랜차이즈 전략을 한국 시장 성장으로"
           },
           "summary": {
-            "en": "Connected Korean culture and communities with product experience and fandom growth while leading marketing across global console and mobile franchises.",
-            "ko": "한국 마케팅 리더로서 글로벌 콘솔·모바일 프랜차이즈의 성장을 이끌며, 한국 문화와 커뮤니티를 제품 경험과 팬덤에 연결했습니다."
+            "en": "Led Korean marketing across global franchises, connecting consumer insight, product teams, retail and platform partners with locally relevant growth opportunities.",
+            "ko": "글로벌 프랜차이즈의 한국 마케팅을 이끌며 소비자 인사이트와 제품팀, 리테일·플랫폼 파트너를 연결해 시장 성장 기회를 발굴했습니다."
           },
           "keywords": {
             "en": [
-              "Cultural Localisation",
-              "Global Strategic Influence",
-              "Creator & Partner Ecosystems"
+              "Market Growth",
+              "Franchise Localization",
+              "Partner Alignment"
             ],
             "ko": [
-              "문화적 현지화",
-              "글로벌 의사결정 영향력",
-              "크리에이터와 파트너 생태계"
+              "시장 성장",
+              "프랜차이즈 현지화",
+              "파트너 협업"
             ]
           },
           "highlights": [
@@ -674,23 +688,23 @@ window.SUNNY_CONTENT = {
           },
           "id": "fifa",
           "headline": {
-            "en": "Build a launch system that moves together.",
-            "ko": "퍼블리셔와 함께 움직이는 출시 체계를 만들다"
+            "en": "Integrate product, publisher and market readiness.",
+            "ko": "제품·퍼블리셔·시장 출시 준비를 하나로"
           },
           "summary": {
-            "en": "Joined as FIFA Online 4’s first Korean marketing hire, built the EA–Nexon launch collaboration model and extended it across Asia.",
-            "ko": "FIFA Online 4의 첫 한국 마케팅 멤버로 합류해, EA–넥슨의 출시 협업 방식을 구축하고 아시아로 확장했습니다."
+            "en": "Built the EA–Nexon One-Team launch model around shared priorities, co-funding, approvals and readiness, then extended the collaboration approach across Asia.",
+            "ko": "공동 목표, 공동 투자, 승인과 출시 준비를 중심으로 EA–넥슨 One-Team 협업 모델을 구축하고 아시아로 확장했습니다."
           },
           "keywords": {
             "en": [
-              "Publisher Collaboration",
-              "Player Transition",
-              "Product-led Storytelling"
+              "Product & GTM Integration",
+              "Launch Readiness",
+              "Matrix Leadership"
             ],
             "ko": [
-              "퍼블리셔 협업",
-              "유저 전환",
-              "제품 기반 스토리텔링"
+              "제품·GTM 통합",
+              "출시 준비",
+              "매트릭스 리더십"
             ]
           },
           "highlights": [
@@ -753,19 +767,19 @@ window.SUNNY_CONTENT = {
         "ko": "2015 — 2017"
       },
       "headline": {
-        "en": "Bring the joy of play into everyday life.",
-        "ko": "게임의 즐거움을 사람들의 일상으로 확장하다"
+        "en": "Develop local demand for global consumer franchises.",
+        "ko": "글로벌 소비자 프랜차이즈의 한국 수요 개발"
       },
       "keywords": {
         "en": [
-          "Culture & Lifestyle",
-          "Brand Experience",
+          "Market Development",
+          "Consumer Demand",
           "Marketing Effectiveness"
         ],
         "ko": [
-          "문화와 라이프스타일",
-          "브랜드 경험",
-          "마케팅 효과 측정"
+          "시장 개발",
+          "소비자 수요",
+          "마케팅 효과"
         ]
       },
       "roles": [
@@ -818,23 +832,23 @@ window.SUNNY_CONTENT = {
           },
           "id": "king",
           "headline": {
-            "en": "Bring the joy of play into everyday life.",
-            "ko": "게임의 즐거움을 사람들의 일상으로 확장하다"
+            "en": "Develop local demand for global consumer franchises.",
+            "ko": "글로벌 소비자 프랜차이즈의 한국 수요 개발"
           },
           "summary": {
-            "en": "Turned a passion for Candy Crush into consumer marketing expertise as King’s first brand marketer in Korea — a defining career transition.",
-            "ko": "한국의 첫 브랜드 마케터로 합류했습니다. 직접 즐겨온 캔디크러쉬의 경험을 소비자 마케팅 역량으로 발전시킨 전환점이었습니다."
+            "en": "As King's first brand marketer in Korea, connected global franchise priorities with local consumer culture, channel opportunities and measurable marketing effectiveness.",
+            "ko": "King의 첫 한국 브랜드 마케터로 글로벌 프랜차이즈 전략과 로컬 소비자 문화, 채널 기회 및 마케팅 효과를 연결했습니다."
           },
           "keywords": {
             "en": [
-              "Culture & Lifestyle",
-              "Brand Experience",
+              "Market Development",
+              "Consumer Demand",
               "Marketing Effectiveness"
             ],
             "ko": [
-              "문화와 라이프스타일",
-              "브랜드 경험",
-              "마케팅 효과 측정"
+              "시장 개발",
+              "소비자 수요",
+              "마케팅 효과"
             ]
           },
           "shortTitle": {
@@ -893,19 +907,19 @@ window.SUNNY_CONTENT = {
         "ko": "2014 — 2015"
       },
       "headline": {
-        "en": "Make technology a product customers understand.",
-        "ko": "개발자의 기술을 고객이 이해하는 제품으로"
+        "en": "Connect product development with market needs.",
+        "ko": "제품 개발과 시장 요구를 연결"
       },
       "keywords": {
         "en": [
           "Product & Market Connection",
-          "Developer Collaboration",
-          "MVP & Experimentation"
+          "MVP",
+          "Experimentation"
         ],
         "ko": [
           "제품과 시장의 연결",
-          "개발팀 협업",
-          "MVP와 빠른 실험"
+          "MVP",
+          "실험"
         ]
       },
       "roles": [
@@ -956,23 +970,23 @@ window.SUNNY_CONTENT = {
           },
           "id": "polycode",
           "headline": {
-            "en": "Make technology a product customers understand.",
-            "ko": "개발자의 기술을 고객이 이해하는 제품으로"
+            "en": "Connect product development with market needs.",
+            "ko": "제품 개발과 시장 요구를 연결"
           },
           "summary": {
-            "en": "Moved from technology into mobile games through a start-up, translating a developer-built SaaS platform into customer value and market opportunities.",
-            "ko": "모바일 게임의 성장기에 기술 스타트업에 합류하며, 기술 분야의 경험과 게임에 대한 관심을 제품·고객 개발로 확장했습니다."
+            "en": "Worked with developers to translate customer needs into product priorities, value propositions and early GTM experiments.",
+            "ko": "개발팀과 함께 고객 요구를 제품 우선순위, 가치 제안, 초기 GTM 실험으로 연결했습니다."
           },
           "keywords": {
             "en": [
               "Product & Market Connection",
-              "Developer Collaboration",
-              "MVP & Experimentation"
+              "MVP",
+              "Experimentation"
             ],
             "ko": [
               "제품과 시장의 연결",
-              "개발팀 협업",
-              "MVP와 빠른 실험"
+              "MVP",
+              "실험"
             ]
           },
           "shortTitle": {
@@ -998,19 +1012,19 @@ window.SUNNY_CONTENT = {
         "ko": "2011 — 2013"
       },
       "headline": {
-        "en": "Turn customer signals into buying action.",
-        "ko": "고객의 신호를 실제 구매로 연결하다"
+        "en": "Align customer intelligence, sales and channel execution.",
+        "ko": "고객 인사이트와 세일즈·채널 실행 통합"
       },
       "keywords": {
         "en": [
-          "Customer Data",
-          "Purchase Journey",
-          "Marketing & Sales Alignment"
+          "Commercial Alignment",
+          "Demand Generation",
+          "Customer Intelligence"
         ],
         "ko": [
-          "고객 데이터",
-          "구매 여정",
-          "마케팅과 세일즈 협업"
+          "사업 실행 통합",
+          "수요 창출",
+          "고객 인사이트"
         ]
       },
       "roles": [
@@ -1061,23 +1075,23 @@ window.SUNNY_CONTENT = {
           },
           "id": "cisco",
           "headline": {
-            "en": "Turn customer signals into buying action.",
-            "ko": "고객의 신호를 실제 구매로 연결하다"
+            "en": "Align customer intelligence, sales and channel execution.",
+            "ko": "고객 인사이트와 세일즈·채널 실행 통합"
           },
           "summary": {
-            "en": "Connected customer data with the purchase journey, helping marketing and sales understand customers and act together.",
-            "ko": "마케팅과 세일즈가 고객을 함께 이해하고 행동하도록 데이터와 구매 여정을 연결했습니다."
+            "en": "Aligned customer data and buying signals across marketing, sales and channel partners to improve conversion and establish a repeatable approach.",
+            "ko": "마케팅·세일즈·채널 파트너의 고객 데이터와 구매 신호를 정렬해 전환을 개선하고 반복 가능한 운영 방식을 구축했습니다."
           },
           "keywords": {
             "en": [
-              "Customer Data",
-              "Purchase Journey",
-              "Marketing & Sales Alignment"
+              "Commercial Alignment",
+              "Demand Generation",
+              "Customer Intelligence"
             ],
             "ko": [
-              "고객 데이터",
-              "구매 여정",
-              "마케팅과 세일즈 협업"
+              "사업 실행 통합",
+              "수요 창출",
+              "고객 인사이트"
             ]
           },
           "shortTitle": {
@@ -1119,19 +1133,19 @@ window.SUNNY_CONTENT = {
         "ko": "2008 — 2011"
       },
       "headline": {
-        "en": "Connect global products with local context.",
-        "ko": "글로벌 제품을 한국 고객의 맥락으로 연결하다"
+        "en": "Translate global products into local seasonal GTM.",
+        "ko": "글로벌 제품 전략을 한국 시즌별 GTM으로"
       },
       "keywords": {
         "en": [
-          "GTM Consulting",
-          "Audience Segmentation",
-          "Product & Channel Alignment"
+          "Seasonal GTM",
+          "Product Launch",
+          "Retail & Sales Alignment"
         ],
         "ko": [
-          "GTM 컨설팅",
-          "고객 세분화",
-          "제품과 채널의 정렬"
+          "시즌별 GTM",
+          "제품 출시",
+          "리테일·세일즈 협업"
         ]
       },
       "roles": [
@@ -1182,23 +1196,23 @@ window.SUNNY_CONTENT = {
           },
           "id": "wunderman",
           "headline": {
-            "en": "Connect global products with local context.",
-            "ko": "글로벌 제품을 한국 고객의 맥락으로 연결하다"
+            "en": "Translate global products into local seasonal GTM.",
+            "ko": "글로벌 제품 전략을 한국 시즌별 GTM으로"
           },
           "summary": {
-            "en": "Advised on Korean launches and seasonal GTM for Microsoft products and services as an external marketing consultant.",
-            "ko": "마케팅 컨설턴트로서 마이크로소프트 제품·서비스의 한국 시장 출시 및 시즈널 GTM 전략을 제안하고 실행을 지원했습니다."
+            "en": "Advised Microsoft on Korean product launches and seasonal GTM, aligning product managers, customer segments, retail and sales partners.",
+            "ko": "Microsoft의 한국 제품 출시 및 시즌별 GTM을 지원하며 상품 담당자, 고객군, 리테일 및 세일즈 파트너의 실행 계획을 정렬했습니다."
           },
           "keywords": {
             "en": [
-              "GTM Consulting",
-              "Audience Segmentation",
-              "Product & Channel Alignment"
+              "Seasonal GTM",
+              "Product Launch",
+              "Retail & Sales Alignment"
             ],
             "ko": [
-              "GTM 컨설팅",
-              "고객 세분화",
-              "제품과 채널의 정렬"
+              "시즌별 GTM",
+              "제품 출시",
+              "리테일·세일즈 협업"
             ]
           },
           "shortTitle": {
@@ -1242,19 +1256,19 @@ window.SUNNY_CONTENT = {
         "ko": "2006 — 2008"
       },
       "headline": {
-        "en": "Build the system behind the experience.",
-        "ko": "복잡한 실행을 반복 가능한 시스템으로"
+        "en": "Build operating foundations behind commercial experiences.",
+        "ko": "사업 성과와 고객 경험을 뒷받침하는 운영 기반 구축"
       },
       "keywords": {
         "en": [
-          "Operating Systems",
-          "Stakeholder Collaboration",
-          "Experience & Commercial Planning"
+          "Business Operations",
+          "P&L & Sponsorship",
+          "Process Design"
         ],
         "ko": [
-          "운영 체계",
-          "이해관계자 협업",
-          "경험과 수익성"
+          "사업 운영",
+          "손익·스폰서십",
+          "프로세스 설계"
         ]
       },
       "roles": [
@@ -1303,23 +1317,23 @@ window.SUNNY_CONTENT = {
           },
           "id": "coex",
           "headline": {
-            "en": "Build the system behind the experience.",
-            "ko": "복잡한 실행을 반복 가능한 시스템으로"
+            "en": "Build operating foundations behind commercial experiences.",
+            "ko": "사업 성과와 고객 경험을 뒷받침하는 운영 기반 구축"
           },
           "summary": {
-            "en": "Developed operating foundations and commercial plans for exhibitions and conventions, coordinating teams and partners to deliver the experience.",
-            "ko": "여러 팀과 협력사가 함께 만드는 전시·컨벤션 현장에서 운영과 사업 관리의 기본기를 익혔습니다."
+            "en": "Developed exhibition workflows and operating standards while contributing to event P&L, sponsorship sales and cross-functional execution.",
+            "ko": "전시 운영 프로세스와 기준을 구축하고 행사 손익 관리, 스폰서십 영업 및 부서 간 실행에 기여했습니다."
           },
           "keywords": {
             "en": [
-              "Operating Systems",
-              "Stakeholder Collaboration",
-              "Experience & Commercial Planning"
+              "Business Operations",
+              "P&L & Sponsorship",
+              "Process Design"
             ],
             "ko": [
-              "운영 체계",
-              "이해관계자 협업",
-              "경험과 수익성"
+              "사업 운영",
+              "손익·스폰서십",
+              "프로세스 설계"
             ]
           },
           "shortTitle": {
@@ -5703,8 +5717,8 @@ window.SUNNY_CONTENT = {
   "about": {
     "headline": "",
     "intro": {
-      "en": "Working on diverse football marketing projects has shown how games, athletes, clubs and fans can build a culture that brings people together. Bridging global brands and local communities has deepened an interest in the meaning a brand can bring to people’s lives.\n\nThe next chapter is about continuing to grow, while helping brands and businesses grow in ways that create meaning and value for people. That means understanding what moves people, reading cultural context, and building lasting experiences with the people involved.",
-      "ko": "다양한 축구 마케팅을 하며, 게임과 선수, 클럽과 팬이 함께 만드는 문화가 사람들을 연결하는 힘을 경험했습니다. 글로벌 브랜드와 로컬 커뮤니티 사이에서 일할수록, 브랜드가 사람들의 삶에 어떤 의미를 남길 수 있는지 더 깊이 생각하게 되었습니다.\n\n이제는 쌓아온 경험을 바탕으로 스스로도 더 성장하고, 비즈니스와 브랜드의 성장을 사람들에게 의미와 가치를 주는 일로 연결하고 싶습니다. 사람의 마음과 문화의 맥락을 이해하고, 함께하는 사람들과 오래가는 경험을 만드는 것이 다음 여정의 방향입니다."
+      "en": "Across technology, games and sports, I have learned that meaningful growth comes from connecting people, understanding local context and aligning diverse teams around a shared purpose. My nine years at EA reinforced the value of global-to-local collaboration and disciplined execution.\n\nThe next chapter is about applying that experience beyond a single function, broadening my business understanding and enabling others to succeed. I bring the experience of a senior leader and the mindset of a learner.",
+      "ko": "기술, 게임, 스포츠 산업을 경험하며 의미 있는 성장은 사람과 시장의 맥락을 이해하고 다양한 팀을 공동의 목표로 연결하는 데서 시작된다는 것을 배웠습니다. EA에서의 9년은 글로벌·로컬 협업과 체계적인 실행의 중요성을 더욱 깊이 이해한 시간이었습니다.\n\n다음 여정에서는 축적한 경험을 하나의 기능에 한정하지 않고 사업 전반에 대한 이해를 넓히며 함께하는 사람들의 성공을 지원하고 싶습니다. 시니어 리더로서의 경험과 배우는 사람의 자세를 함께 가져가겠습니다."
     },
     "philosophy": [
       {
@@ -5731,8 +5745,8 @@ window.SUNNY_CONTENT = {
           "ko": "일하는 방식"
         },
         "text": {
-          "en": "People-centred collaboration, backed by passion and dedication — building a shared direction and seeing the work through together.",
-          "ko": "사람을 중심에 두고, 열정과 헌신으로 매사에 임합니다. 함께 일하는 사람들과 방향을 맞추고, 맡은 일이 끝까지 이어지도록 책임을 다합니다."
+          "en": "Create clarity, listen to functional experts and build shared ownership. Leadership means enabling collective success and seeing the work through together.",
+          "ko": "방향을 명확히 하고 각 분야 전문가의 의견을 경청하며 공동의 책임을 만듭니다. 리더십은 함께 성공하고 끝까지 실행하도록 돕는 것이라고 믿습니다."
         }
       },
       {
@@ -5741,8 +5755,18 @@ window.SUNNY_CONTENT = {
           "ko": "나의 관심사"
         },
         "text": {
-          "en": "Football, music, games and entertainment in many forms, alongside wellness and education — exploring how culture can help people live well and grow together.",
-          "ko": "축구, 음악, 게임을 비롯한 다양한 엔터테인먼트와 웰니스, 교육에 관심이 깊습니다. 사람들이 건강하게 살아가고 함께 성장할 수 있는, 지속가능한 문화를 탐구합니다."
+          "en": "Football, street dance, hip-hop, music, games and creative communities — exploring how culture brings people together.",
+          "ko": "축구, 스트리트 댄스, 힙합, 음악, 게임과 창작자 커뮤니티에 관심이 있으며 문화가 사람들을 연결하는 방식에 주목합니다."
+        }
+      },
+      {
+        "title": {
+          "en": "Education",
+          "ko": "학력"
+        },
+        "text": {
+          "en": "Executive MBA, Aalto University (2023).",
+          "ko": "Aalto University Executive MBA (2023)."
         }
       }
     ],
@@ -5764,8 +5788,8 @@ window.SUNNY_CONTENT = {
       "ko": "사람들이 즐기고, 만들고, 연결되는 방식에서 영감을 얻습니다. 음악과 일상의 문화, 같은 관심으로 모인 커뮤니티가 오래가는 경험을 만드는 모습에 주목합니다."
     },
     "next": {
-      "en": "Keep learning. Build new possibilities where culture, technology and human understanding meet — and turn them into meaningful experiences and lasting growth.",
-      "ko": "계속 배우고, 새로운 가능성을 만들고 싶습니다. 문화와 기술, 사람에 대한 이해를 연결해 의미 있는 경험과 지속되는 성장으로 이어가려 합니다."
+      "en": "Keep learning. Connect global strategy with local insight, enable collective success and broaden my business understanding beyond marketing.",
+      "ko": "계속 배우며 글로벌 전략과 로컬 인사이트를 연결하고 공동의 성공을 지원하며 마케팅을 넘어 사업 전반의 이해를 넓히겠습니다."
     },
     "gallery": [
       {
@@ -6316,7 +6340,7 @@ window.SUNNY_CONTENT = {
       "mainNav": "Main navigation",
       "languageNav": "Site language",
       "skip": "Skip to content",
-      "heroEyebrow": "FOOTBALL / GAMES / TECHNOLOGY",
+      "heroEyebrow": "GLOBAL STRATEGY / LOCAL EXECUTION / CULTURE",
       "perspective": "MY PERSPECTIVE",
       "mission": "NEXT MISSION",
       "exploreJourney": "Explore my journey ↗",
@@ -6402,7 +6426,7 @@ window.SUNNY_CONTENT = {
       "behindEyebrow": "PEOPLE / PROCESS / SHARED MOMENTS",
       "behindIntro": "The people, places and shared moments behind the work. From creative development to time on the pitch — an ongoing journey built together.",
       "moreMoments": "More moments",
-      "projectScaleLabel": "Football work at a glance",
+      "projectScaleLabel": "Selected business outcomes",
       "projectArchiveCredit": "From Sunny’s personal project archive.",
       "projectRightsNote": "Selected work was delivered with cross-functional teams and external partners. All trademarks and project assets remain the property of their respective owners."
     },
@@ -6413,7 +6437,7 @@ window.SUNNY_CONTENT = {
       "mainNav": "주요 메뉴",
       "languageNav": "사이트 언어",
       "skip": "본문으로 이동",
-      "heroEyebrow": "FOOTBALL / GAMES / TECHNOLOGY",
+      "heroEyebrow": "GLOBAL STRATEGY / LOCAL EXECUTION / CULTURE",
       "perspective": "나의 관점",
       "mission": "다음 미션",
       "exploreJourney": "커리어 여정 보기 ↗",
@@ -6499,24 +6523,24 @@ window.SUNNY_CONTENT = {
       "behindEyebrow": "PEOPLE / PROCESS / SHARED MOMENTS",
       "behindIntro": "결과물 뒤에는 함께한 사람들과 시간이 있습니다. 크리에이티브를 준비하는 현장부터 축구 피치 위의 순간까지, 함께 만들어온 여정의 기록입니다.",
       "moreMoments": "더 많은 순간 보기",
-      "projectScaleLabel": "축구 프로젝트 규모",
+      "projectScaleLabel": "주요 사업 성과",
       "projectArchiveCredit": "Sunny의 개인 프로젝트 기록 사진.",
       "projectRightsNote": "모든 프로젝트는 다양한 내부 팀 및 외부 파트너와 함께 진행했습니다. 상표와 프로젝트 자산의 권리는 각 권리자에게 있습니다."
     }
   },
   "projectIntroduction": {
-    "en": "Football marketing, partnerships and fan experiences led across Korea and Asia — connecting cultural relevance with participation and commercial growth.",
-    "ko": "한국과 아시아에서 리딩한 축구 마케팅·파트너십·팬 경험. 문화적 공감을 실제 참여와 비즈니스 성장으로 연결했던 프로젝트입니다."
+    "en": "Selected work across technology, games and sports — connecting global franchise strategy, consumer insight, partner ecosystems and coordinated execution to measurable growth.",
+    "ko": "기술·게임·스포츠 산업의 주요 프로젝트. 글로벌 프랜차이즈 전략, 소비자 인사이트, 파트너 생태계와 통합 실행을 측정 가능한 성장으로 연결했습니다."
   },
   "featuredProjectIds": [
-    "fifa20-adidas",
-    "fc24-house",
+    "fo4-launch",
     "cultural-kits",
-    "king-soda-infinite-challenge",
-    "fc-futures",
-    "wunderman-office-2010",
+    "fifa20-adidas",
     "cisco-mso-play",
-    "creator-network-korea"
+    "wunderman-microsoft-gtm",
+    "creator-network-korea",
+    "sims",
+    "fc-futures"
   ],
   "careerProjectHighlights": {
     "ea/football": [
@@ -6545,8 +6569,8 @@ window.SUNNY_CONTENT = {
       "cisco-data-profiling"
     ],
     "wunderman/wunderman": [
+      "wunderman-microsoft-gtm",
       "wunderman-office-2010",
-      "wunderman-heroes-happen-here-2008",
       "wunderman-windows-7-launch"
     ],
     "coex/coex": [
@@ -6969,38 +6993,38 @@ window.SUNNY_CONTENT = {
   "release": "20261016-portfolio-2",
   "projectScale": [
     {
-      "value": "9",
+      "value": "70+",
       "label": {
-        "en": "launch showcases",
-        "ko": "출시·공개 쇼케이스"
+        "en": "annual partner activations",
+        "ko": "연간 파트너 액티베이션"
       }
     },
     {
-      "value": "8",
+      "value": "13 → 8",
       "label": {
-        "en": "cultural kits",
-        "ko": "컬처 킷"
+        "en": "asset approval days",
+        "ko": "어셋 승인 기간(일)"
       }
     },
     {
-      "value": "5,000+",
+      "value": "2×+",
       "label": {
-        "en": "children",
-        "ko": "어린이 참여"
+        "en": "direct revenue contribution growth",
+        "ko": "직접 매출 기여 성장"
       }
     },
     {
-      "value": "7",
+      "value": "33 → 77%+",
       "label": {
-        "en": "K League seasons",
-        "ko": "K리그 시즌"
+        "en": "measured sales conversion",
+        "ko": "측정 세일즈 전환율"
       }
     },
     {
-      "value": "SCALE",
+      "value": "100+",
       "label": {
-        "en": "pre-launch player acquisition",
-        "ko": "출시 전 대규모 유저 확보"
+        "en": "creator network",
+        "ko": "크리에이터 네트워크"
       }
     }
   ]
