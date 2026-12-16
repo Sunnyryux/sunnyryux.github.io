@@ -2611,8 +2611,8 @@ window.SUNNY_CONTENT = {
         "ko": "크리에이터 생태계"
       },
       "summary": {
-        "en": "Reinterpreted EA’s global creator programme for Korea → built a 100+ creator network in year one with minimal incremental marketing spend.",
-        "ko": "EA 글로벌 크리에이터 프로그램을 한국 시장에 맞게 재해석 → 추가 마케팅 비용을 거의 들이지 않고 1년 차에 100명+ 네트워크 구축."
+        "en": "Adapted EA’s global programme for Korea → built a network of 100+ creators and generated 50M views in year one with minimal additional marketing spend.",
+        "ko": "EA 글로벌 프로그램을 한국 시장에 맞게 현지화 → 추가 마케팅 비용을 거의 들이지 않고 첫해 크리에이터 100명 이상 확보, 누적 조회수 5천만 회 달성."
       },
       "context": {
         "en": "Limited budgets and resources required a sustainable alternative to one-off paid broadcasts—one that helped emerging creators and EA games grow together.",
@@ -2631,8 +2631,8 @@ window.SUNNY_CONTENT = {
         ]
       },
       "outcome": {
-        "en": "recruited more than 100 creators in the first year and created a reusable collaboration base across seven-plus EA franchises.",
-        "ko": "1년 차에 100명 이상의 크리에이터를 확보하고, 7개 이상 EA 프랜차이즈에서 반복 활용 가능한 협업 기반 구축."
+        "en": "Recruited 100+ creators whose content generated 50 million views in the programme’s first year. The network supported ongoing collaborations across 7+ EA franchises.",
+        "ko": "론칭 첫해 크리에이터 100명 이상을 확보하고 참여 크리에이터의 콘텐츠로 누적 조회수 5천만 회를 달성했습니다. 이 네트워크를 기반으로 EA 프랜차이즈 7개 이상에서 협업을 이어갔습니다."
       },
       "insight": {
         "en": "A creator programme scales when access and growth opportunities—not only fees—form a credible value exchange for both sides.",
@@ -2643,7 +2643,14 @@ window.SUNNY_CONTENT = {
           "value": "100+",
           "label": {
             "en": "creators · first year",
-            "ko": "크리에이터 · 1년 차"
+            "ko": "크리에이터 · 첫해"
+          }
+        },
+        {
+          "value": "50M",
+          "label": {
+            "en": "views · first year",
+            "ko": "누적 조회수 · 첫해"
           }
         },
         {
