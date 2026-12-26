@@ -22,6 +22,12 @@
   <script src="assets/content.js?v=20261216-creator-network" defer></script>
   <script src="assets/site.js?v=20261021-title-1" defer></script>
   <script src="assets/video.js?v=20261027-full-soda-film-1" defer></script>
+  <style>
+    #sunny-brand .personal-mission { margin:clamp(32px,5vw,72px) 0; padding-left:clamp(16px,2vw,30px); border-left:3px solid #ff0078 }
+    #sunny-brand .personal-mission p { margin:12px 0 0; max-width:58ch; font-size:clamp(19px,2vw,30px); line-height:1.5; font-weight:600; text-wrap:balance; word-break:keep-all }
+    #sunny-brand:lang(ko) .personal-mission[lang="en"],
+    #sunny-brand:lang(en) .personal-mission[lang="ko"] { display:none }
+  </style>
 </head>
 <body>
   <div id="sunny-brand" data-language="en" lang="en">
@@ -83,6 +89,14 @@
       <section data-view="about" class="page-view" aria-labelledby="about-heading" hidden>
         <div class="page-heading"><div><p class="eyebrow" data-i18n="aboutEyebrow">03 / ABOUT ME</p><h1 id="about-heading" data-i18n="aboutHeading">Beyond<br>the work.</h1><div class="contact-links about-top-links" role="group" aria-label="Contact links" data-i18n-aria="aboutContact"><a id="send-email-link" class="action action-light" data-i18n="sendEmail">Send me an email ↗</a><a id="linkedin-link" target="_blank" rel="noopener noreferrer" data-i18n="linkedin">Connect on LinkedIn ↗</a></div></div></div>
         <div class="about-intro"><div><p class="small-label" data-i18n="myStory">MY STORY</p><div id="about-intro"></div></div><figure><img id="about-image" loading="lazy" alt=""><figcaption data-i18n="fieldCaption">A MOMENT IN THE JOURNEY / EA SPORTS FC</figcaption></figure></div>
+        <section class="personal-mission" lang="en">
+          <h2 class="small-label">My personal mission for 2027</h2>
+          <p>To hold on to what I love, stay curious about how the world is changing, and use my own perspective to make a positive difference with kindness.</p>
+        </section>
+        <section class="personal-mission" lang="ko">
+          <h2 class="small-label">2027년 자기 사명서</h2>
+          <p>내가 좋아하는 것들을 최대한 지키면서 세상의 변화에 관심을 갖고 나의 시각을 통해 긍정적인 영향력을 줄 수 있는 친절한 사람이 되는 것.</p>
+        </section>
         <div id="philosophy-grid" class="philosophy-grid"></div>
         <div class="about-facts"><div><h3 data-i18n="values">What I value</h3><div id="values-copy"></div></div><div><h3 data-i18n="inspiration">What inspires me</h3><div id="inspiration-copy"></div></div><div><h3 data-i18n="next">What comes next</h3><div id="next-copy"></div></div></div>
         <section class="behind-work" id="behind-work" aria-labelledby="behind-heading"><p class="small-label" data-i18n="behindEyebrow">PEOPLE / PROCESS / SHARED MOMENTS</p><h2 id="behind-heading" data-i18n="behindHeading">Behind the Work.</h2><p class="behind-intro" data-i18n="behindIntro"></p><div id="behind-gallery"></div><p class="archive-credit" data-i18n="projectArchiveCredit">From Sunny’s personal project archive.</p></section>
